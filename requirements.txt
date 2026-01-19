@@ -1,0 +1,42 @@
+# Core Dependencies
+torch>=2.0.0
+transformers>=4.44.0
+tokenizers>=0.20.0
+accelerate>=1.1.0
+peft>=0.13.0
+
+# Training & Optimization
+deepspeed>=0.14.0
+bitsandbytes>=0.44.0
+optimum>=1.23.0
+auto-gptq>=0.7.1
+autoawq>=0.2.7
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.26.0
+datasets>=2.14.0
+scikit-learn>=1.3.0
+
+# Vector Retrieval
+sentence-transformers>=3.1.0
+faiss-cpu>=1.7.4  # 或 faiss-gpu 如果需要GPU加速
+
+# Inference & Serving
+vllm>=0.6.3
+logits-processor-zoo>=0.1.0
+
+# Utilities
+tqdm>=4.65.0
+jupyter>=1.0.0
+notebook>=7.0.0
+ipywidgets>=8.0.0
+
+# OpenAI API (可选，用于GPT-4o数据处理)
+openai>=1.0.0
+
+# Others
+beautifulsoup4>=4.12.0
+pillow>=9.5.0
+regex>=2024.5.15
+

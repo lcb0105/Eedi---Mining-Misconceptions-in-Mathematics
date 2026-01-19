@@ -1,0 +1,109 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# PyTorch
+*.pth
+*.pt
+*.bin
+*.safetensors
+
+# Models
+models/
+checkpoints/
+*.ckpt
+adapter.bin
+
+# Data
+data/
+*.csv
+*.jsonl
+*.json
+*.parquet
+*.npy
+*.pkl
+*.pickle
+
+# Kaggle
+kaggle.json
+input/
+
+# Logs
+logs/
+*.log
+tensorboard/
+ds_tensorboard_logs/
+wandb/
+
+# DeepSpeed
+.deepspeed_env
+ds_config*.json
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Output
+output/
+results/
+submissions/
+submission*.csv
+
+# Cache
+.cache/
+*.cache
+
+# HuggingFace
+transformers_cache/
+.huggingface/
+
+# System
+Thumbs.db
+.directory
+
